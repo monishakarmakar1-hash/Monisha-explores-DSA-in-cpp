@@ -1,0 +1,13 @@
+# C++ build outputs
+*.exe
+*.out
+*.o
+*.obj
+
+# VS Code local settings
+.vscode/*
+!.vscode/tasks.json
+
+# OS files
+.DS_Store
+Thumbs.db
