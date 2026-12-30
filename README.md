@@ -27,7 +27,7 @@ Progress is based on the solutions currently added to this repository.
 | Topic | Progress |
 |---|---:|
 | 🔷 Logic Building & Patterns | **35%** · 7 programs |
-| 🧱 C++ Basics & Complexity | 0% |
+| 🧱 C++ Basics & Complexity | **100%** · completed earlier |
 | 🔃 Sorting | 0% |
 | 🧮 Arrays & Hashing | 0% |
 | 🔍 Binary Search | 0% |
@@ -46,7 +46,7 @@ Progress is based on the solutions currently added to this repository.
 ## 🗺️ Roadmap
 
 ```text
-01  Foundations and complexity
+01  Foundations and complexity       ✅ completed
 02  Logic building and patterns       ← currently exploring
 03  Sorting and arrays
 04  Binary search and strings
