@@ -10,7 +10,7 @@ Progress is based on the solutions currently added to this repository.
 
 | Topic | Progress |
 |---|---:|
-| Logic Building & Patterns | **50%** · 10 programs |
+| Logic Building & Patterns | **45%** · 10 programs |
 | C++ Basics & Complexity | **100%** · completed earlier |
 | Sorting | 0% |
 | Arrays & Hashing | 0% |
